@@ -1,0 +1,22 @@
+seed: 42
+dataset:
+  kind: "sklearn"
+  name: "breast_cancer"
+  test_size: 0.2
+  scale: true
+  n_features: 4
+  class_subset: null
+quantum:
+  feature_map: "zz"
+  reps: 2
+  entanglement: "linear"
+  shots: 1024
+  backend: "aer"
+  method: "fidelity"
+svm:
+  c: 1.0
+  probability: false
+run:
+  cache_dir: "outputs/cache"
+  out_dir: "outputs/runs"
+  plot: true
